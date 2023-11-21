@@ -3,8 +3,9 @@
 - This part is benchmarking video codecs within a 60-second duration of an online meeting on an iPhone 13 running iOS 17.0.2. The codecs included in the benchmark are VP8, VP9, H.264, H.265, and AV1.
 - The benchmark aims to quickly compare the performance differences between these codecs during a short online meeting session.
 
-[![Benchmark](https://github.com/lambiengcode/waterbus/blob/main/benchmark/h265-benchmark-plot.png)](https://docs.waterbus.tech#gh-dark-mode-only)
-[![Benchmark](https://github.com/lambiengcode/waterbus/blob/main/benchmark/h265-benchmark-plot-light.png)](https://docs.waterbus.tech#gh-light-mode-only)
+<picture>
+    <source width="100%" alt="lambiengcode" media="(prefers-color-scheme: dark)" srcset="https://github.com/lambiengcode/waterbus/blob/main/benchmark/h265-benchmark-plot.png">
+    <img width="100%" alt="lambiengcode" src="https://github.com/lambiengcode/waterbus/blob/main/benchmark/h265-benchmark-plot-light.png"></picture>
 
 ### Device Specifications
 
