@@ -6,10 +6,129 @@ This is an Online Meeting App that utilizes Flutter and WebRTC technologies to p
 
 The Waterbus concept has been used for physical transportation, but it can also be applied to online meeting platforms. A virtual Waterbus platform would allow users to travel along a virtual route and stop at designated locations to attend meetings. The platform could also incorporate gamification elements for increased engagement. This approach provides a unique and fun way for remote teams to collaborate while acknowledging the trend of using waterways for transportation.
 
-## Meeting Diagram
+## Online Meeting Diagram
 
-![](https://docs.waterbus.tech/img/waterbus-diagram.png)
+[![Diagram](./screenshots/waterbus-diagram-dark.png)](https://docs.waterbus.tech#gh-dark-mode-only)
+[![Diagram](./screenshots/waterbus-diagram.png)](https://docs.waterbus.tech#gh-light-mode-only)
 
-## Benchmark Your Meetings (video)
+## 📂 Repository Structure
 
-![](https://docs.waterbus.tech/img/benchmark_plot.png)
+```sh
+└── waterbus/
+    ├── .githooks/
+    │   ├── pre-commit
+    │   └── pre-push
+    ├── .github/
+    │   ├── FUNDING.yml
+    │   ├── ISSUE_TEMPLATE/
+    │   ├── dependabot.yml
+    │   └── workflows/
+    │       ├── ci.yml
+    │       └── release.yml
+    ├── .metadata
+    ├── analysis_options.yaml
+    ├── android/
+    │   ├── app/
+    │   │   ├── build.gradle
+    │   │   ├── google-services.json
+    │   │   ├── proguard-rules.pro
+    │   │   └── src/
+    │   ├── build.gradle
+    │   ├── gradle/
+    │   │   └── wrapper/
+    │   └── settings.gradle
+    ├── benchmark/
+    │   ├── benchmark.txt
+    │   └── plot_benchmark_results.gp
+    ├── codecov.yml
+    ├── ios/
+    │   ├── BroadcastAppGroup/
+    │   │   └── BroadcastAppGroupHandler.swift
+    │   ├── BroadcastWaterbus/
+    │   │   ├── Atomic.swift
+    │   │   ├── BroadcastWaterbus.entitlements
+    │   │   ├── DarwinNotificationCenter.swift
+    │   │   ├── Info.plist
+    │   │   ├── SampleHandler.swift
+    │   │   ├── SampleUploader.swift
+    │   │   └── SocketConnection.swift
+    │   ├── Flutter/
+    │   │   ├── AppFrameworkInfo.plist
+    │   │   ├── Debug.xcconfig
+    │   │   └── Release.xcconfig
+    │   ├── Podfile
+    │   ├── Podfile.lock
+    │   ├── Runner/
+    │   │   ├── AppDelegate.swift
+    │   │   ├── Assets.xcassets/
+    │   │   ├── Base.lproj/
+    │   │   ├── GoogleService-Info.plist
+    │   │   ├── Info.plist
+    │   │   ├── Runner-Bridging-Header.h
+    │   │   └── Runner.entitlements
+    │   ├── Runner.xcodeproj/
+    │   │   ├── project.pbxproj
+    │   │   ├── project.xcworkspace/
+    │   │   └── xcshareddata/
+    │   ├── Runner.xcworkspace/
+    │   │   ├── contents.xcworkspacedata
+    │   │   └── xcshareddata/
+    │   └── clean-pods.sh
+    ├── launcher_icon_setup.yaml
+    ├── lib/
+    │   ├── core/
+    │   │   ├── app/
+    │   │   ├── constants/
+    │   │   ├── error/
+    │   │   ├── helpers/
+    │   │   ├── injection/
+    │   │   ├── navigator/
+    │   │   ├── types/
+    │   │   ├── usecase/
+    │   │   └── utils/
+    │   ├── features/
+    │   │   ├── app/
+    │   │   ├── auth/
+    │   │   ├── chats/
+    │   │   ├── common/
+    │   │   ├── conversation/
+    │   │   ├── home/
+    │   │   ├── meeting/
+    │   │   ├── notifications/
+    │   │   ├── profile/
+    │   │   ├── schedule/
+    │   │   └── settings/
+    │   ├── gen/
+    │   │   ├── assets.gen.dart
+    │   │   └── fonts.gen.dart
+    │   └── main.dart
+    ├── packages/
+    │   ├── auth/
+    │   │   ├── .metadata
+    │   │   ├── analysis_options.yaml
+    │   │   ├── lib/
+    │   │   ├── pubspec.yaml
+    │   │   └── test/
+    │   └── sizer/
+    │       ├── .metadata
+    │       ├── analysis_options.yaml
+    │       ├── lib/
+    │       └── pubspec.yaml
+    ├── pubspec.lock
+    ├── pubspec.yaml
+    ├── run.sh
+    ├── screenshots/
+    ├── splash-setup.yaml
+    ├── test/
+    │   ├── constants/
+    │   │   └── sample_file_path.dart
+    │   ├── features/
+    │   │   ├── auth/
+    │   │   ├── meeting/
+    │   │   └── profile/
+    │   └── fixtures/
+    │       ├── auth/
+    │       ├── fixture_reader.dart
+    │       └── meeting/
+
+```
