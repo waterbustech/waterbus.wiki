@@ -30,7 +30,7 @@ flutter test
 
 ---
 
-## Usage
+## 💊 Usage
 
 1. Sign up for an account
 2. Create a new meeting
