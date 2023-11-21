@@ -2,6 +2,7 @@
    <source width="100%" alt="lambiengcode" media="(prefers-color-scheme: dark)" srcset="https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner-dark.png">
    <img width="100%" alt="lambiengcode" src="https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner.png">
 </picture>
+
 ## Waterbus: Online Meeting App using Flutter and WebRTC SFU (Selective Forwarding Unit)
 
 This is an Online Meeting App that utilizes Flutter and WebRTC technologies to provide users with a platform to conduct virtual meetings, conferences, and webinars. The app is built to provide seamless audio and video communication, as well as screen sharing, chat functionality, and file sharing.
