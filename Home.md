@@ -1,6 +1,7 @@
-## Waterbus: Online Meeting App using Flutter and WebRTC SFU (Selective Forwarding Unit)
+[![Banner](https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner-dark.png)](https://docs.waterbus.tech#gh-dark-mode-only)
+[![Banner](https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner.png)](https://docs.waterbus.tech#gh-light-mode-only)
 
-<img src="https://github.com/waterbusio/.github/blob/main/profile/images/waterbus_banner_1.png?raw=true" width="100%"/>
+## Waterbus: Online Meeting App using Flutter and WebRTC SFU (Selective Forwarding Unit)
 
 This is an Online Meeting App that utilizes Flutter and WebRTC technologies to provide users with a platform to conduct virtual meetings, conferences, and webinars. The app is built to provide seamless audio and video communication, as well as screen sharing, chat functionality, and file sharing.
 
@@ -8,8 +9,8 @@ The Waterbus concept has been used for physical transportation, but it can also 
 
 ## Online Meeting Diagram
 
-[![Diagram](./screenshots/waterbus-diagram-dark.png)](https://docs.waterbus.tech#gh-dark-mode-only)
-[![Diagram](./screenshots/waterbus-diagram.png)](https://docs.waterbus.tech#gh-light-mode-only)
+[![Diagram](https://github.com/lambiengcode/waterbus/blob/main/screenshots/waterbus-diagram-dark.png?raw=true)](https://docs.waterbus.tech#gh-dark-mode-only)
+[![Diagram](https://github.com/lambiengcode/waterbus/blob/main/screenshots/waterbus-diagram.png?raw=true)](https://docs.waterbus.tech#gh-light-mode-only)
 
 ## 📂 Repository Structure
 
