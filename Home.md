@@ -10,8 +10,10 @@ The Waterbus concept has been used for physical transportation, but it can also 
 
 ## Online Meeting Diagram
 
-[![Diagram](https://github.com/lambiengcode/waterbus/blob/main/screenshots/waterbus-diagram-dark.png?raw=true)](https://docs.waterbus.tech#gh-dark-mode-only)
-[![Diagram](https://github.com/lambiengcode/waterbus/blob/main/screenshots/waterbus-diagram.png?raw=true)](https://docs.waterbus.tech#gh-light-mode-only)
+<picture>
+   <source width="100%" alt="lambiengcode" media="(prefers-color-scheme: dark)" srcset="https://github.com/lambiengcode/waterbus/blob/main/screenshots/waterbus-diagram-dark.png?raw=true">
+   <img width="100%" alt="lambiengcode" src="https://github.com/lambiengcode/waterbus/blob/main/screenshots/waterbus-diagram.png?raw=true">
+</picture>
 
 ## 📂 Repository Structure
 
