@@ -27,10 +27,8 @@
 
 ### Release 1.2
 
-- [ ] Edit Background (Android)
-  - [ ] Virtual Background
-  - [ ] Blur Background
-- [ ] Picture in picture
+- [x] Virtual Background
+- [x] Picture in picture
 
 ### Release 1.3
 
