@@ -1,3 +1,18 @@
-<h1>Waterbus Wiki</h1>
+## Waterbus Wiki
+- [Home](https://github.com/lambiengcode/waterbus/wiki) of the Wiki
+- [Roadmap]()
+- [Chat]() on Slack
+- [Installation]()
+- [Usage](https://api.flutter.dev/)
+- [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md)
 
-<h1>Features</h1>
+## Features
+
+- [Screen Sharing]()
+- [End to end encryption]()
+- Picture in Picture
+     - [Android]()
+     - [iOS]()
+- Virtual Background
+     - [Android]()
+     - [iOS]()
