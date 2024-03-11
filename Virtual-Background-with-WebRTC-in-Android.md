@@ -2,7 +2,11 @@
 
 Virtual backgrounds are becoming necessary nowadays in the video conferencing world. It allows us to replace our natural background with an image or a video. We can also upload our custom images in the background.
 
-By end of this blog, you can expect the virtual background feature to look like this.
+👉 By end of this wiki, you can expect the virtual background feature to look like this:
+
+<div align="center">
+<a href="https://youtube.com/shorts/PDIDbVoHT5o"><img src="https://ytcards.demolab.com/?id=PDIDbVoHT5o&amp;title=Virtual%20Background%20on%20Android%20%28Mediapipe%20for%20Image%20segment%29&amp;lang=en&amp;timestamp=1709774408&amp;background_color=%230d1117&amp;title_color=%23ffffff&amp;stats_color=%23dedede&amp;max_title_lines=2&amp;width=250&amp;border_radius=10&amp;duration=27" alt="Virtual Background on Android (Mediapipe for Image segment)" title="Virtual Background on Android (Mediapipe for Image segment"></a>
+</div>
 
 # Dependencies
 
@@ -51,4 +55,6 @@ Model Name | CPU Latency | GPU Latency
 SelfieSegmenter (square) | 33.46ms | 35.15ms
 
 
+# Reference
 
+- https://www.100ms.live/blog/webrtc-virtual-background-android
