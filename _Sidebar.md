@@ -14,7 +14,7 @@
      - [Android]()
      - [iOS]()
 - Virtual Background
-     - [Android]()
-     - [iOS]()
+     - [Android](https://github.com/lambiengcode/waterbus/wiki/Virtual-Background-with-WebRTC-in-Android)
+     - [iOS](https://github.com/lambiengcode/waterbus/wiki/Virtual-Background-with-WebRTC-in-iOS)
 - [WebRTC SFU](https://github.com/lambiengcode/waterbus/wiki/WebRTC-SFU)
 - [Benchmark](https://github.com/lambiengcode/waterbus/wiki/Benchmark)
