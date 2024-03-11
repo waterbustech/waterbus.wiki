@@ -18,10 +18,8 @@
   <a href="https://github.com/lambiengcode/waterbus/blob/main/LICENSE">License</a>
 </p>
 
-<picture>
-   <source width="100%" alt="lambiengcode" media="(prefers-color-scheme: dark)" srcset="https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner-dark.png">
-   <img width="100%" alt="lambiengcode" src="https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner.png">
-</picture>
+[![Banner](https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner-dark.png?raw=true)](https://docs.waterbus.tech#gh-dark-mode-only)
+[![Banner](https://github.com/lambiengcode/waterbus/blob/main/screenshots/banner.png?raw=true)](https://docs.waterbus.tech#gh-light-mode-only)
 
 <h3 align="center">👉 The Virtual Background feature supports both Android and iOS</h3>
 <br/>
