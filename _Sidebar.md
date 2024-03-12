@@ -10,10 +10,10 @@
 
 - [Screen Sharing](https://github.com/lambiengcode/waterbus/wiki/iOS-Screen-Sharing)
 - [End to end encryption]()
-- Picture in Picture
+- [Picture in Picture]()
      - [Android]()
      - [iOS](https://github.com/lambiengcode/waterbus/wiki/How-to-implement-Picture-in-Picture-%E2%80%90-iOS)
-- Virtual Background
+- [Virtual Background]()
      - [Android](https://github.com/lambiengcode/waterbus/wiki/Virtual-Background-with-WebRTC-in-Android)
      - [iOS](https://github.com/lambiengcode/waterbus/wiki/Virtual-Background-with-WebRTC-in-iOS)
 - [WebRTC SFU](https://github.com/lambiengcode/waterbus/wiki/WebRTC-SFU)
