@@ -57,8 +57,8 @@
 <details>
 <summary> 🖼️ Online Meeting Diagram</summary>
 
-[![Diagram](./screenshots/waterbus-diagram-dark.png)](https://docs.waterbus.tech#gh-dark-mode-only)
-[![Diagram](./screenshots/waterbus-diagram.png)](https://docs.waterbus.tech#gh-light-mode-only)
+[![Diagram](https://github.com/lambiengcode/waterbus/raw/main/screenshots/waterbus-diagram-dark.png)](https://docs.waterbus.tech#gh-dark-mode-only)
+[![Diagram](https://github.com/lambiengcode/waterbus/raw/main/screenshots/waterbus-diagram.png)](https://docs.waterbus.tech#gh-light-mode-only)
 
 </details>
 
