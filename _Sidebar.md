@@ -12,7 +12,7 @@
 - [End to end encryption]()
 - Picture in Picture
      - [Android]()
-     - [iOS]()
+     - [iOS](https://github.com/lambiengcode/waterbus/wiki/How-to-implement-Picture-in-Picture-%E2%80%90-iOS)
 - Virtual Background
      - [Android](https://github.com/lambiengcode/waterbus/wiki/Virtual-Background-with-WebRTC-in-Android)
      - [iOS](https://github.com/lambiengcode/waterbus/wiki/Virtual-Background-with-WebRTC-in-iOS)
