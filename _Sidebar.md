@@ -8,7 +8,7 @@
 
 ## Features
 
-- [Screen Sharing]()
+- [Screen Sharing](https://github.com/lambiengcode/waterbus/wiki/iOS-Screen-Sharing)
 - [End to end encryption]()
 - Picture in Picture
      - [Android]()
