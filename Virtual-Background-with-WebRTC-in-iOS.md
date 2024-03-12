@@ -24,13 +24,6 @@ In today's virtual conferencing landscape, the ability to seamlessly swap out yo
 ## Create a class to get VideoFrame to separate background
 
 ```swift
-//
-//  RTCVideoPipe.swift
-//  flutter_webrtc
-//
-//  Created by lambiengcode on 06/03/2024.
-//
-
 import Foundation
 import WebRTC
 
@@ -100,13 +93,6 @@ videoPipe = [[RTCVideoPipe alloc] initWithVideoSource: videoSource];
 ## Create a class implement VisionKit to separate background
 
 ```swift
-//
-//  RTCVirtualBackground.swift
-//  flutter_webrtc
-//
-//  Created by lambiengcode on 06/03/2024.
-//
-
 import Foundation
 import AVFoundation
 import Vision
